@@ -20,3 +20,7 @@ Puis exécuter `TP_LoRA.ipynb` depuis ce dossier (GPU conseillé).
 ## Modèle fusionné
 
 https://huggingface.co/issame12/qwen2.5-1.5b-lora-fusionne
+
+Reconstituer le modèle (Git Bash) :
+
+    cat modele_fusionne/model.safetensors.part-* > modele_fusionne/model.safetensors
