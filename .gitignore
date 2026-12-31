@@ -1,4 +1,4 @@
 adaptateur/
-modele_fusionne/
+modele_fusionne/model.safetensors
 checkpoints/
 .ipynb_checkpoints/
